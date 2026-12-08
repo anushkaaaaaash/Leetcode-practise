@@ -12,7 +12,7 @@
 class Solution {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
 
-        ListNode dummy = new ListNode(-1);
+        ListNode dummy = new ListNode(0);
         ListNode curr = dummy;
 
         while (list1 != null && list2 != null) {
@@ -29,12 +29,12 @@ class Solution {
             curr = curr.next;
         }
 
-        if (list1 != null) {
-            curr.next = list1;
+        if (list1 == null) {
+            curr.next = list2;
         }
 
-        if (list2 != null) {
-            curr.next = list2;
+        if (list2 == null) {
+            curr.next = list1;
         }
 
         return dummy.next;
