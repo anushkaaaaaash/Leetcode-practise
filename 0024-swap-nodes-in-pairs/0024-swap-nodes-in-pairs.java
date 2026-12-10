@@ -8,28 +8,29 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
+
 class Solution {
     public ListNode swapPairs(ListNode head) {
 
-        ListNode dummy = new ListNode(0);
-        dummy.next = head;
-
-        ListNode prev = dummy;
-
-        while (prev.next != null && prev.next.next != null) {
-
-            ListNode first = prev.next;
-            ListNode second = first.next;
-
-            // Swap
-            first.next = second.next;
-            second.next = first;
-            prev.next = second;
-
-            // Move forward
-            prev = first;
+        // Base case
+        if(head == null || head.next == null) {
+            return head;
         }
 
-        return dummy.next;
+        // Take first two nodes
+        ListNode first = head;
+        ListNode second = head.next;
+
+        // Recursively swap remaining nodes
+        ListNode remaining = swapPairs(second.next);
+
+        // Connect first node to remaining list
+        first.next = remaining;
+
+        // Connect second node to first node
+        second.next = first;
+
+        // Return new head
+        return second;
     }
 }
