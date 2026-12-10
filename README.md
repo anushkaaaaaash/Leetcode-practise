@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0020-valid-parentheses) |
 | [0572-subtree-of-another-tree](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
 |  |
@@ -100,4 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
