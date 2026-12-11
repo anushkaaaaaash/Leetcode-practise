@@ -94,15 +94,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 ## Stack
 |  |
 | ------- |
@@ -111,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0020-valid-parentheses) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
