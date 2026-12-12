@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
@@ -118,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
