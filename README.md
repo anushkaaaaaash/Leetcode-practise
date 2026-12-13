@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,8 +134,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
