@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0704-binary-search](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0704-binary-search) |
 ## Linked List
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
+| [0704-binary-search](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
