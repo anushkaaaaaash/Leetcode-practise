@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0098-validate-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0257-binary-tree-paths) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0098-validate-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0257-binary-tree-paths) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0001-two-sum) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0136-single-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0215-kth-largest-element-in-an-array) |
 ## Sorting
@@ -107,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0001-two-sum) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
