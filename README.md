@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0206-reverse-linked-list) |
+| [1922-count-good-numbers](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1922-count-good-numbers) |
 ## Array
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0258-add-digits) |
+| [1922-count-good-numbers](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1922-count-good-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
