@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0704-binary-search](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1004-max-consecutive-ones-iii) |
 ## Linked List
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 | [0704-binary-search](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Divide and Conquer
 |  |
@@ -171,11 +173,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Backtracking
 |  |
