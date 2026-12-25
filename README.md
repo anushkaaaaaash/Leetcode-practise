@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0229-majority-element-ii) |
 | [0704-binary-search](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0704-binary-search) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -170,10 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/0209-minimum-size-subarray-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/anushkaaaaaash/Leetcode-practise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Backtracking
 |  |
 | ------- |
